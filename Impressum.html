@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum</title>
+    <style>
+        body {
+            background-color: #D8F781; /* Hintergrundfarbe */
+            line-height: 1; /* Zeilenabstand von 1 */
+            margin: 0; /* Seitenränder entfernen */
+            padding: 0; /* Innenabstand entfernen */
+        }
+        h1, h2 {
+            font-size: 1em; /* Kleiner Schriftgröße für Überschriften */
+            margin-bottom: 3px; /* Abstand von 3 zu den folgenden Absätzen */
+        }
+        .info {
+            margin-top: 2em; /* Abstand von 2em über dem nächsten Absatz */
+            line-height: 0.8; /* Zeilenabstand von 0.8 */
+        }
+        .email {
+            margin-top: 0.5em; /* Abstand von 0.5em über dem nächsten Absatz */
+            margin-bottom: 1em; /* Abstand von 1em unter dem Absatz */
+        }
+        .website {
+            margin-top: 0.5em; /* Abstand von 0.5em über dem nächsten Absatz */
+        }
+        /* Neue Größe des EEE-Logos */
+        .eee-logo {
+            width: 100%; /* Volle Breite */
+            max-width: 500px; /* Maximale Breite */
+            height: auto; /* Automatische Höhe */
+        }
+
+        /* Media Queries für responsive Darstellung */
+        @media screen and (min-width: 768px) {
+            h1, h2 {
+                font-size: 1.5em; /* Größere Schriftgröße für Überschriften auf größeren Bildschirmen */
+            }
+            .eee-logo {
+                max-width: 333px; /* Größere maximale Breite für das Logo auf größeren Bildschirmen */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Impressum</h1>
+    <p>Angaben gemäß § 5 TMG:</p>
+
+    <!-- Benutzerdefinierte Klasse für individuelle Abstände -->
+    <div style="margin-top: 1em;">
+        <h2>Inhaber</h2>
+        <p>Philippos Paschos</p>
+        <p>Grevener Straße 165-167</p>
+        <p>48159 Münster</p>
+    </div>
+
+    <!-- Benutzerdefinierte Klasse für individuelle Abstände -->
+    <div style="margin-top: 1em;">
+        <h2>Kontakt</h2>
+        <p>Telefon: 0251-3238124</p>
+        <p>Mobilfunk: 0177-5806575</p>
+        <p class="email">E-Mail: <a href="mailto:info@example.com">Paschos@mail.de</a></p>
+        <p class="website">Webseite: <a href="http://www.example.com">www.muenster-energieberatung.de</a></p>
+    </div>
+
+    <!-- Benutzerdefinierte Klasse für individuelle Abstände -->
+    <div class="info" style="margin-top: 1em;">
+        <p class="info">Freiberuflicher Energieeffizienz-Experte:</p>
+        <p>Eingetragen in der Energieeffizienz-Expertenliste der Deutschen Energieagentur</p>
+        <p class="website">Webseite: <a href="http://www.example.com">www.energie-effizienz-experten.de</a></p>
+    </div>
+
+    <!-- Bilddatei einfügen -->
+    <img src="EEE Logo.jpg" alt="EEE-Logo" class="eee-logo">
+
+</body>
+
+</html>
+

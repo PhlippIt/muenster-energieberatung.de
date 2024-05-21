@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Webseite</title>
+    <style>
+        /* Allgemeine Stile */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('hintergrundbild.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        header {
+            padding: 10px 0;
+            background-color: rgba(0, 0, 0, 0.8);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+            width: 100%;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+            text-align: center;
+            color: white;
+        }
+
+        #footer {
+            position: relative;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            text-align: center;
+            padding: 9px 0;
+            z-index: 20;
+        }
+
+        #footer p {
+            display: inline-block;
+            margin: 5px;
+            color: white;
+            margin-right: 5px;
+        }
+
+        #content {
+            margin-top: 0;
+            margin-bottom: 0;
+            margin-left: 0%;
+            width: 27.7%;
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+            color: white;
+            line-height: 1.2;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 14px;
+        }
+
+        ul li::before {
+            content: "\2022";
+            position: absolute;
+            left: 0;
+            color: white;
+        }
+
+        #footer a {
+            color: white;
+        }
+
+        /* Media Queries für responsives Design */
+
+        @media screen and (max-width: 1200px) {
+            #content {
+                width: 40%;
+                margin-left: 30%;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            #content {
+                width: 80%;
+                margin-left: 10%;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            #content {
+                width: 90%;
+                margin-left: 5%;
+            }
+        }
+
+        #content h3 {
+            text-align: center;
+        }
+
+        #copyright {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Energieberatung für Wohngebäude in Münster</h1>
+    </header>
+
+    <div id="content">
+        <h3>Willkommen bei Ihrem Energieberater!</h3>
+
+        <p>Mein Name ist Philippos Paschos. Als freiberuflicher Energieeffizienz-Experte bin ich Ihre zuverlässige Anlaufstelle für alle Fragen rund um die energetische Bewertung und Sanierung von Wohnhäusern. Mit meiner Expertise und Erfahrung unterstütze ich Sie dabei, Ihre Immobilie energieeffizienter zu gestalten und langfristig Kosten zu sparen.</p>
+
+        <h4>Qualifikationen:</h4>
+        <ul>
+            <li>Ausbildung an der Akademie der Ingenieure in Stuttgart-Ostfildern für den Bereich Energieberatung für Wohngebäude.</li>
+            <li>Eingetragen in der Expertenliste der Deutschen Energieagentur (dena).</li>
+            <li>Berechtigt, Förderanträge beim BAFA und der KfW zu stellen: Profitieren Sie von staatlichen Fördermitteln für Ihre Sanierungsprojekte. Als zertifizierter Experte stehe ich Ihnen bei der Antragstellung und Abwicklung zur Seite.</li>
+        </ul>
+
+        <h4>Dienstleistungen:</h4>
+        <ul>
+            <li>Energetische Bewertung von Wohnhäusern: Durch eine detaillierte Analyse ermittele ich den Energieverbrauch Ihrer Immobilie und identifiziere Potenziale zur Verbesserung der Energieeffizienz.</li>
+            <li>Rechnerische Erstellung eines individuellen Sanierungsfahrplans: Auf Basis der Bewertung entwickele ich einen maßgeschneiderten Plan, der die optimalen Sanierungsschritte für Ihre Immobilie festlegt.</li>
+            <li>Empfehlung von Sanierungsschritten: Ich berate Sie umfassend zu den verschiedenen Sanierungsoptionen und unterstütze Sie dabei, die richtigen Entscheidungen für Ihr Projekt zu treffen.</li>
+            <li>Erstellung von Energieausweisen für Wohngebäude: Ich erstelle für Sie alle erforderlichen Energieausweise gemäß den gesetzlichen Vorgaben, um den Energieverbrauch Ihrer Immobilie transparent zu machen.</li>
+        </ul>
+
+        <p>Vertrauen Sie auf meine Fachkompetenz und profitieren Sie von einer professionellen und ganzheitlichen Betreuung Ihrer Energieeffizienzprojekte. Kontaktieren Sie mich noch heute, um Ihre individuellen Anforderungen zu besprechen und gemeinsam Lösungen zu entwickeln.</p>
+    </div>
+
+    <div id="footer">
+        <p>Philippos Paschos, Grevener Straße 165-167, 48159 Münster</p>
+        <p>| Mobilfunknummer: 0157 75806575</p>
+        <p>| Festnetznummer: 0251 3238124</p>
+        <p>| E-Mail: Paschos@email.de</p> 
+        <p>| <a href="Impressum.html" style="color: white;">Impressum</a> | <a href="Datenschutzrichtlinie.html" style="color: white;">Datenschutzrichtlinie</a> | <span id="copyright"><a href="C-R.pdf" style="color: white;">&copy; Release</a></span></p>
+    </div>
+</body>
+</html>
