@@ -151,4 +151,18 @@
         <p>| <a href="Impressum.html" style="color: white;">Impressum</a> | <a href="Datenschutzrichtlinie.html" style="color: white;">Datenschutzrichtlinie</a> | <span id="copyright"><a href="C-R.pdf" style="color: white;">&copy; Release</a></span></p>
     </div>
 </body>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var img = new Image();
+        img.src = 'hintergrundbild.jpg';
+        img.onload = function() {
+            console.log("Hintergrundbild erfolgreich geladen.");
+        };
+        img.onerror = function() {
+            console.error("Hintergrundbild konnte nicht geladen werden.");
+        };
+    });
+</script>
+
 </html>
