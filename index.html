@@ -2,154 +2,440 @@
 <html lang="de">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Energieberatung Münster</title>
-    <style>
-        /* Allgemeine Stile */
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: Arial, sans-serif;
-            background-image: url('Hintergrundbild.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            background-repeat: no-repeat;
-        }
 
-        header {
-            padding: 10px 0;
-            background-color: rgba(0, 0, 0, 0.8);
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-            width: 100%;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        header h1 {
-            margin: 0;
-            font-size: 24px;
-            text-align: center;
-            color: white;
-        }
+<title>Energieberatung Münster</title>
 
-        #footer {
-            position: relative;
-            width: 100%;
-            background-color: rgba(0, 0, 0, 0.8);
-            text-align: center;
-            padding: 9px 0;
-            z-index: 20;
-        }
+<style>
 
-        #footer p {
-            display: inline-block;
-            margin: 5px;
-            color: white;
-            margin-right: 5px;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        #content {
-            margin-top: 0;
-            margin-bottom: 0;
-            margin-left: 0%;
-            width: 27.7%;
-            background-color: rgba(0, 0, 0, 0.8);
-            padding: 15px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-            color: white;
-            line-height: 1.2;
-        }
 
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
+html, body {
 
-        ul li {
-            position: relative;
-            padding-left: 20px;
-            margin-bottom: 14px;
-        }
+    margin:0;
+    padding:0;
 
-        ul li::before {
-            content: "\2022";
-            position: absolute;
-            left: 0;
-            color: white;
-        }
+    width:100%;
+    height:100%;
 
-        #footer a {
-            color: white;
-        }
+    overflow:hidden;
 
-        /* Media Queries für responsives Design */
+    font-family:Arial,sans-serif;
 
-        @media screen and (max-width: 1200px) {
-            #content {
-                width: 40%;
-                margin-left: 30%;
-            }
-        }
+}
 
-        @media screen and (max-width: 768px) {
-            #content {
-                width: 80%;
-                margin-left: 10%;
-            }
-        }
 
-        @media screen and (max-width: 480px) {
-            #content {
-                width: 90%;
-                margin-left: 5%;
-            }
-        }
+body {
 
-        #content h3 {
-            text-align: center;
-        }
+    display:flex;
 
-        #copyright {
-            margin-left: 10px;
-        }
-    </style>
+    flex-direction:column;
+
+    height:100vh;
+
+    background-image:url('Hintergrundbild.jpg');
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+}
+
+
+
+/* HEADER */
+
+header {
+
+    flex-shrink:0;
+
+    width:100%;
+
+    padding:clamp(5px,1vh,15px);
+
+    background-color:rgba(0,0,0,0.8);
+
+    box-shadow:0 2px 4px rgba(0,0,0,0.5);
+
+}
+
+
+header h1 {
+
+    margin:0;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:clamp(18px,2vw + 0.5vh,40px);
+
+}
+
+
+
+/* HAUPTBEREICH */
+
+main {
+
+    flex:1;
+
+    display:flex;
+
+    min-height:0;
+
+}
+
+
+
+/* CONTENT OVERLAY */
+
+#content {
+
+    width:clamp(280px,35vw,650px);
+
+    background-color:rgba(0,0,0,0.8);
+
+    color:white;
+
+    padding:clamp(10px,1.5vw,30px);
+
+    box-shadow:0 2px 4px rgba(0,0,0,0.5);
+
+    font-size:clamp(11px,0.75vw + 0.45vh,20px);
+
+    line-height:1.45;
+
+}
+
+
+
+/* HAUPTÜBERSCHRIFT */
+
+#content h3 {
+
+    text-align:center;
+
+    margin-top:0;
+
+    margin-bottom:clamp(20px,3vh,40px);
+
+    font-size:clamp(15px,1.2vw + 0.4vh,30px);
+
+}
+
+
+
+/* ZWISCHENÜBERSCHRIFTEN */
+
+#content h4 {
+
+    margin-top:clamp(20px,3vh,35px);
+
+    margin-bottom:clamp(8px,1vh,15px);
+
+    font-size:clamp(13px,1vw + 0.3vh,24px);
+
+}
+
+
+
+/* ABSÄTZE */
+
+#content p {
+
+    margin-top:0;
+
+    margin-bottom:clamp(6px,1vh,16px);
+
+}
+
+
+/* ABSCHLUSSTEXT */
+
+#content .abschluss {
+
+    margin-top:clamp(20px,3vh,40px);
+
+}
+
+
+
+/* LISTEN */
+
+ul {
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0 0 clamp(6px,1vh,15px) 0;
+
+}
+
+
+ul li {
+
+    position:relative;
+
+    padding-left:clamp(12px,1vw,22px);
+
+    margin-bottom:clamp(3px,0.5vh,10px);
+
+}
+
+
+ul li::before {
+
+    content:"•";
+
+    position:absolute;
+
+    left:0;
+
+    color:white;
+
+}
+
+
+
+/* FOOTER */
+
+#footer {
+
+    flex-shrink:0;
+
+    width:100%;
+
+    background-color:rgba(0,0,0,0.8);
+
+    color:white;
+
+    text-align:center;
+
+    padding:clamp(5px,1vh,12px);
+
+    font-size:clamp(10px,0.7vw + 0.3vh,17px);
+
+}
+
+
+#footer p {
+
+    display:inline-block;
+
+    margin:clamp(2px,0.3vh,5px);
+
+}
+
+
+#footer a {
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+
+#footer a:hover {
+
+    text-decoration:underline;
+
+}
+
+
+
+/* TABLET */
+
+@media(max-width:900px){
+
+    #content {
+
+        width:70%;
+
+    }
+
+}
+
+
+
+/* SMARTPHONE */
+
+@media(max-width:600px){
+
+    body {
+
+        background-attachment:scroll;
+
+    }
+
+
+    #content {
+
+        width:92%;
+
+        margin:auto;
+
+    }
+
+
+    #footer p {
+
+        display:block;
+
+        margin:2px;
+
+    }
+
+}
+
+
+</style>
+
 </head>
 
+
 <body>
-    <header>
-        <h1>Energieberatung für Ihr Wohngebäude</h1>
-    </header>
 
-    <div id="content">
-        <h3>Energie sparen. Förderung nutzen. Sanierung planen.</h3>
 
-        <p>Ich bin Philippos Paschos – unabhängiger Energieberater in Münster. Ich helfe Ihnen, Ihr Wohngebäude energieeffizienter zu machen, staatliche Förderungen zu nutzen und dauerhaft Kosten zu senken.</p>
+<header>
 
-        <h4>Meine Qualifikationen</h4>
-        <ul>
-            <li>Zertifizierter Energieberater (Akademie der Ingenieure, Stuttgart)</li>
-            <li>Eingetragen in der dena-Expertenliste</li>
-            <li>Zugelassen für BAFA- und KfW-Förderanträge</li>
-        </ul>
+<h1>
+Energieberatung für Ihr Wohngebäude
+</h1>
 
-        <h4>Was ich für Sie tue</h4>
-        <ul>
-            <li>Energetische Bewertung Ihres Wohngebäudes</li>
-            <li>Individueller Sanierungsfahrplan</li>
-            <li>Beratung zu Sanierungsmaßnahmen – inkl. Wärmeschutznachweisen</li>
-            <li>Fördermittelbeantragung (BAFA, KfW) und Begleitung</li>
-            <li>Erstellung von Energieausweisen</li>
-        </ul>
+</header>
 
-        <p>Sprechen Sie mich an – ich berate Sie persönlich und unverbindlich.</p>
-    </div>
 
-    <div id="footer">
-        <p>Philippos Paschos, Grevener Straße 165-167, 48159 Münster</p>
-        <p>| Mobilfunknummer: 0157 75806575</p>
-        <p>| Festnetznummer: 0251 3238124</p>
-        <p>| E-Mail: Paschos@email.de</p>
-        <p>| <a href="Impressum.html" style="color: white;">Impressum</a> | <a href="Datenschutzrichtlinie.html" style="color: white;">Datenschutzrichtlinie</a> | <span id="copyright"><a href="C-R.pdf" style="color: white;">&copy; Release</a></span></p>
-    </div>
+
+<main>
+
+
+<div id="content">
+
+
+<h3>
+Energie sparen. Förderung nutzen. Sanierung planen.
+</h3>
+
+
+<p>
+Ich bin Philippos Paschos – unabhängiger Energieberater in Münster.
+Ich helfe Ihnen, Ihr Wohngebäude energieeffizienter zu machen,
+staatliche Förderungen zu nutzen und dauerhaft Kosten zu senken.
+</p>
+
+
+<h4>
+Meine Qualifikationen
+</h4>
+
+
+<ul>
+
+<li>
+Zertifizierter Energieberater (Akademie der Ingenieure, Stuttgart)
+</li>
+
+<li>
+Eingetragen in der dena-Expertenliste
+</li>
+
+<li>
+Zugelassen für BAFA- und KfW-Förderanträge
+</li>
+
+</ul>
+
+
+<h4>
+Was ich für Sie tue
+</h4>
+
+
+<ul>
+
+<li>
+Energetische Bewertung Ihres Wohngebäudes
+</li>
+
+<li>
+Individueller Sanierungsfahrplan
+</li>
+
+<li>
+Beratung zu Sanierungsmaßnahmen – inkl. Wärmeschutznachweisen
+</li>
+
+<li>
+Fördermittelbeantragung (BAFA, KfW) und Begleitung
+</li>
+
+<li>
+Erstellung von Energieausweisen
+</li>
+
+</ul>
+
+
+<p class="abschluss">
+Sprechen Sie mich an – ich berate Sie persönlich und unverbindlich.
+</p>
+
+
+</div>
+
+
+</main>
+
+
+
+<div id="footer">
+
+
+<p>
+Philippos Paschos, Grevener Straße 165-167, 48159 Münster
+</p>
+
+
+<p>
+| Mobilfunknummer: 0157 75806575
+</p>
+
+
+<p>
+| Festnetznummer: 0251 3238124
+</p>
+
+
+<p>
+| E-Mail: Paschos@email.de
+</p>
+
+
+<p>
+|
+<a href="Impressum.html">Impressum</a>
+|
+<a href="Datenschutzrichtlinie.html">Datenschutzrichtlinie</a>
+|
+<a href="C-R.pdf">&copy; Release</a>
+</p>
+
+
+</div>
+
+
 </body>
+
 </html>
