@@ -21,9 +21,11 @@ html, body {
     padding:0;
 
     width:100%;
-    height:100%;
-
-    overflow:auto; /* EINZIGE ÄNDERUNG: auto statt hidden */
+    
+    /* Entfernt: height:100% und overflow:hidden */
+    /* Hinzugefügt: min-height:100vh */
+    min-height:100vh; 
+    overflow:auto; /* Erlaubt Scrollen */
 
     font-family:Arial,sans-serif;
 
@@ -36,7 +38,8 @@ body {
 
     flex-direction:column;
 
-    height:100vh;
+    /* Geändert: height:100vh -> min-height:100vh */
+    min-height:100vh;
 
     background-image:url('Hintergrundbild.jpg');
 
